@@ -1,0 +1,27 @@
+/* Hero Section */
+.hero-section {
+  background: url('../images/cafe.jpg') center/cover no-repeat;
+  height: 100vh;
+  position: relative;
+}
+
+.hero-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.hero-section .container {
+  position: relative;
+  z-index: 2;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  transition: 0.3s ease;
+}
+
+h2 {
+  color: #dc3545;
+}
